@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.env
+
+# Streamlit secrets (중요! API 키 보호)
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data files (캐시된 데이터)
+*.csv
+*.pkl
+data/
+
+# PDF/Excel 문서 (선택적)
+# *.pdf
+# *.xlsx
+
+# Claude Code
+.claude/
